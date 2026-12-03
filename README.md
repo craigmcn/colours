@@ -295,6 +295,7 @@ CSS output is identical to the Copy button's text. JSON output has `tool`, `vers
 ## Development
 
 ```bash
+corepack enable  # once: Yarn comes from package.json's packageManager (Node 25+: npm i -g corepack first)
 yarn install
 yarn dev         # start local dev server at http://localhost:3060
 yarn build       # production build
