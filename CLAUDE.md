@@ -7,6 +7,7 @@ React + TypeScript SPA (Vite) with five colour tools (plus the `colours-tokens` 
 ## Commands
 
 ```bash
+corepack enable      # once per machine: provides Yarn 4.14.1 from packageManager (Node 25+: npm i -g corepack first)
 yarn husky           # once per fresh clone: enables the git hooks
 yarn dev             # dev server on port 3060
 yarn test --run      # run tests once (omit --run for watch mode)
