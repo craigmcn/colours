@@ -97,7 +97,7 @@ A repository ruleset ("Branch Protection Best Practices") is active and applies 
 ### Completed (2026-05-04) — PR #65
 
 - Removed legacy `.eslintrc.json` (superseded by `eslint.config.js`)
-- Migrated npm → Yarn 4 (`yarn@4.14.1`, node-modules linker); binary committed at `.yarn/releases/`; `package-lock.json` replaced by `yarn.lock`
+- Migrated npm → Yarn 4 (`yarn@4.14.1`, node-modules linker); binary committed at `.yarn/releases/` (removed 2026-12-03: Yarn now comes from Corepack via `packageManager`); `package-lock.json` replaced by `yarn.lock`
 - Added `@testing-library/dom` as explicit dev dep — required because Yarn 4 does not auto-hoist peer deps
 - Upgraded Vite 6 → 8 and `@vitejs/plugin-react` 4 → 6
 - Updated `.husky/pre-commit` and `.github/workflows/test.yml` from npm to yarn
