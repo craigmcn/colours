@@ -1,10 +1,19 @@
 version: 2
+# Dependabot's updater can't read the token env var .yarnrc.yml expects, so
+# it gets the Font Awesome registry here (the secret is a Dependabot secret).
+registries:
+  fontawesome:
+    type: npm-registry
+    url: https://npm.fontawesome.com
+    token: ${{secrets.FONTAWESOME_NPM_AUTH_TOKEN}}
 updates:
   # Security updates only: limit 0 turns version updates off, and the group
   # bundles concurrent advisories into one PR so CI runs once.
   - package-ecosystem: npm
     directories:
       - "/"
+    registries:
+      - fontawesome
     schedule:
       interval: weekly
     open-pull-requests-limit: 0
